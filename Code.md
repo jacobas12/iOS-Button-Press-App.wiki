@@ -12,9 +12,7 @@ import SwiftUI
 struct ContentView: View {
     @State var count = 0
     var body: some View {
-        
         VStack {
-            
             Text("Button Count: \(count)")
                             .font(.title)
                         Button(action: {
@@ -24,15 +22,11 @@ struct ContentView: View {
                                 .font(.headline)
                                 .foregroundColor(.white)
                         }
-                        
             }
         .padding()
         .background(Color.pink)
-        
-    }
-       
+    } 
 }
-
 struct ContentView_Previews: PreviewProvider {
     static var previews: some View {
         ContentView()
