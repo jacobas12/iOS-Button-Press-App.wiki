@@ -1,4 +1,3 @@
-Welcome to the iOS-Button-Press-App wiki!
 Below is my code for the project:
 
 //
